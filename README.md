@@ -1,10 +1,24 @@
 # jduroncortiz.github.io
 
-Personal professional profile and CV website for Javier Durón Cortiz.
+[![Live Site](https://img.shields.io/badge/Website-jduroncortiz.github.io-1e3a5f?style=flat-square)](https://jduroncortiz.github.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-The site currently highlights:
-- MSc Electronics & ICT Engineering Technology at KU Leuven (Chip Design)
-- Embedded systems, electronics, instrumentation and mechatronics
-- Professional automation and experimental-laboratory engineering experience
-- Selected academic, industrial and personal engineering projects
-- Current focus on chip design, with particular interest in photonics and quantum hardware
+Personal professional profile and print-ready online CV for **Javier Durón Cortiz** ([https://jduroncortiz.github.io/](https://jduroncortiz.github.io/)).
+
+## Highlights
+
+- **MSc Electronics & ICT Engineering Technology — Chip Design** at **KU Leuven**
+- **~8 years of industrial automation & experimental instrumentation experience** (Veolia / SUEZ Water Technologies & Solutions, General Electric)
+- **Embedded systems, electronics, data acquisition (DAQ), and mechatronics**
+- **Current specialization interests:** Chip design, semiconductor & electro-optical devices, photonics, and quantum hardware
+
+## Linked Open-Source Repositories
+
+- [`build4public`](https://github.com/Jduroncortiz/build4public) — Distributed Embedded Monitoring & Control System (ESP32-S3 & PIC18F57Q43)
+- [`simpleLibTado`](https://github.com/Jduroncortiz/simpleLibTado) — Python Tado Cloud OAuth2 Device Flow & Telemetry Client
+- [`Arduino-LabVIEW_LIFA-Base`](https://github.com/Jduroncortiz/Arduino-LabVIEW_LIFA-Base) — Arduino–LabVIEW Serial DAQ & Control Firmware
+- [`ESP8266_Send-and-receive`](https://github.com/Jduroncortiz/ESP8266_Send-and-receive) — UART-to-Wi-Fi Remote Analog SVG Datalogger
+
+## License
+
+Source code licensed under the [MIT License](LICENSE).
