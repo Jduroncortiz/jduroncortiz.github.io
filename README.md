@@ -14,6 +14,7 @@ Personal professional profile and print-ready online CV for **Javier Durón Cort
 
 ## Linked Open-Source Repositories
 
+- [`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform) — Self-Hosted Docker & MariaDB Home Automation, SCADA & Greenhouse IoT Platform
 - [`build4public`](https://github.com/Jduroncortiz/build4public) — Distributed Embedded Monitoring & Control System (ESP32-S3 & PIC18F57Q43)
 - [`simpleLibTado`](https://github.com/Jduroncortiz/simpleLibTado) — Python Tado Cloud OAuth2 Device Flow & Telemetry Client
 - [`Arduino-LabVIEW_LIFA-Base`](https://github.com/Jduroncortiz/Arduino-LabVIEW_LIFA-Base) — Arduino–LabVIEW Serial DAQ & Control Firmware
