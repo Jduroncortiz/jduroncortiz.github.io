@@ -14,6 +14,8 @@ Personal professional profile and print-ready online CV for **Javier Durón Cort
 
 ## Linked Open-Source Repositories
 
+- [`PEoC-VLJ/peoc-layout-toolkit`](https://github.com/PEoC-VLJ/peoc-layout-toolkit) ([Website](https://peoc-vlj.github.io/peoc-layout-toolkit-website/)) — PEoC Extractor: KLayout Distributed Power-Transistor Resistance Extraction & Constrained Metal3 Layout Optimization (KU Leuven)
+- [`DSO2512G-Firmware`](https://github.com/Jduroncortiz/DSO2512G-Firmware) — Bare-Metal ARM926EJ-S Oscilloscope Firmware Reconstruction, ASan/UBSan Host Tests & USB/PC Stack
 - [`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform) — Self-Hosted Docker & MariaDB Home Automation, SCADA & Greenhouse IoT Platform
 - [`jarvis-prototype`](https://github.com/Jduroncortiz/jarvis-prototype) — Bounded-Latency Local CPU Voice & Web AI Assistant
 - [`build4public`](https://github.com/Jduroncortiz/build4public) — Distributed Embedded Monitoring & Control System (ESP32-S3 & PIC18F57Q43)
